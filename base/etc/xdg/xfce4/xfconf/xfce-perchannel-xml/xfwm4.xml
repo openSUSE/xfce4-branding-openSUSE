@@ -2,7 +2,7 @@
 
 <channel name="xfwm4" version="1.0">
   <property name="general" type="empty">
-    <property name="theme" type="string" value="Greybird-Geeko-Light"/>
+    <property name="theme" type="string" value="Adwaita-openSUSE-xfce-dark"/>
     <property name="title_font" type="string" value="Noto Sans Semi-Bold 11"/>
     <property name="double_click_time" type="int" value="400"/>
     <property name="use_compositing" type="bool" value="true"/>
@@ -10,6 +10,18 @@
     <property name="show_frame_shadow" type="bool" value="true"/>
     <property name="show_popup_shadow" type="bool" value="true"/>
     <property name="workspace_count" type="int" value="2"/>
+    <property name="workspace_names" type="array">
+      <value type="string" value="1"/>
+      <value type="string" value="2"/>
+      <value type="string" value="3"/>
+      <value type="string" value="4"/>
+      <value type="string" value="5"/>
+      <value type="string" value="6"/>
+      <value type="string" value="7"/>
+      <value type="string" value="8"/>
+      <value type="string" value="9"/>
+      <value type="string" value="10"/>
+    </property>
     <property name="wrap_windows" type="bool" value="false"/>
     <property name="tile_on_move" type="bool" value="true"/>
   </property>

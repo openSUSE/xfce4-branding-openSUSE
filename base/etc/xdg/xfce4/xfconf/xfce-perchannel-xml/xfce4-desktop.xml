@@ -6,5 +6,8 @@
   </property>
   <property name="windowlist-menu" type="empty">
     <property name="show" type="bool" value="false"/>
-  </property>  
+  </property>
+  <property name="desktop-icons" type="empty">
+    <property name="use-custom-label-background-color" type="bool" value="false"/>
+  </property>
 </channel>

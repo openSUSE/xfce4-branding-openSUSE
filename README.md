@@ -3,52 +3,50 @@ of the Xfce desktop.
 
 If you want to work on modifications for a new release, please create a
 branch based on the latest version, make your changes there and push
-it as new branch to github.
+it as new branch to GitHub.
 
 Do not rebase the history - the repository becomes too large otherwise
-and we need to be able to deleted old branches at times.
+and we need to be able to delete old branches at times.
 
 -----------------------------------------------------------------------
 
-Working with this repo in Pagure
-------------------------------------
+Working with this repo on GitHub
+--------------------------------
 
-On github concepts: origin links to your forked repository and we
-standardized the name of the original to upstream by convention.
+By convention, `origin` points to your fork and `upstream` points to the
+original repository.
 
-First, create a fork of the repo, following this guide:
-https://docs.pagure.org/pagure/usage/forks.html
+First, fork the repo, following this guide:
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
 
 Then clone your fork to your PC:
 
-    git clone https://code.opensuse.org/forks/$YOUR_PAGURE_ACCOUNT/xfce/xfce4-branding-openSUSE.git
+    git clone git@github.com:$YOUR_GITHUB_ACCOUNT/xfce4-branding-openSUSE.git
+
 and add the original repository as remote:
 
     cd xfce4-branding-openSUSE
-    git remote add upstream https://code.opensuse.org/xfce/xfce4-branding-openSUSE.git
+    git remote add upstream https://github.com/openSUSE/xfce4-branding-openSUSE.git
 
-Fetch the original content and checkout/merge the branch you want to work on:
+Fetch the original content and create a branch for your work:
 
     git fetch upstream
-    git checkout -b main
-    git merge upstream main
+    git checkout -b my-change upstream/main
 
 Now you can work with your local branch as you normally would.
 
-To commit your changes to your fork, do:
+To commit your changes and push them to your fork, do:
 
     git commit -m "A useful description (eventually boo#NR) describing what changed"
-(use -a if all the changes are relatives to the same commit)
+    git push -u origin my-change
 
-    git push
-This will update your repository fork.
+(use `git commit -a` to include all modified files)
 
-Then you can create a pull request, as described here:
-https://docs.pagure.org/pagure/usage/pull_requests.html
+Then open a pull request against `openSUSE/xfce4-branding-openSUSE`,
+as described here:
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork
 
 If you want to sync with upstream changes, do a:
 
     git fetch upstream
-    git merge upstream main
-
-(this is doing manually what git pull will do when set up)
+    git merge upstream/main
